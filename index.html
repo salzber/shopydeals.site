@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CasaLuxe – Modern Luxury Furniture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-slate-900 font-sans">
+
+    <div class="bg-blue-950 text-white text-center py-2 text-sm tracking-wide">
+        Complimentary White-Glove Delivery Across India | 10-Year Warranty
+    </div>
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-blue-950 tracking-wider">CASALUXE</h1>
+            <div class="space-x-6 hidden md:block font-medium">
+                <a href="#" class="text-slate-600 hover:text-blue-900">Home</a>
+                <a href="#categories" class="text-slate-600 hover:text-blue-900">Collections</a>
+                <a href="info.html#about" class="text-slate-600 hover:text-blue-900">About Us</a>
+                <a href="info.html#contact" class="text-slate-600 hover:text-blue-900">Contact</a>
+            </div>
+            <a href="info.html" class="md:hidden text-blue-900 font-semibold">Menu & Info</a>
+        </div>
+    </nav>
+
+    <header class="relative bg-blue-900 text-white">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0" alt="Luxury Living Room" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-blue-950 opacity-70"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-6 py-24 md:py-32 text-center md:text-left flex flex-col items-center md:items-start">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 leading-tight">Elevate Your <br><span class="text-blue-200">Living Space</span></h1>
+            <p class="text-lg md:text-xl mb-8 max-w-lg text-gray-200">Experience the perfect blend of modern luxury and timeless craftsmanship for your home.</p>
+            <button class="bg-white text-blue-950 px-10 py-3 rounded-full font-bold shadow-lg hover:bg-gray-100 transition-all">
+                Explore Collection
+            </button>
+        </div>
+    </header>
+
+    <section class="max-w-7xl mx-auto p-6 mt-[-30px] relative z-10 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+        <div class="bg-white p-6 rounded-lg shadow-md border border-gray-100"><span class="block text-2xl mb-2">🪵</span> Premium Solid Wood</div>
+        <div class="bg-white p-6 rounded-lg shadow-md border border-gray-100"><span class="block text-2xl mb-2">🛠️</span> Free Installation</div>
+        <div class="bg-white p-6 rounded-lg shadow-md border border-gray-100"><span class="block text-2xl mb-2">✨</span> Luxury Finish</div>
+        <div class="bg-white p-6 rounded-lg shadow-md border border-gray-100"><span class="block text-2xl mb-2">🛡️</span> Easy Replacements</div>
+    </section>
+
+    <section id="categories" class="max-w-7xl mx-auto p-8 mt-8">
+        <h2 class="text-3xl font-bold mb-8 text-center text-blue-950">Shop by Space</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="group overflow-hidden rounded-lg shadow cursor-pointer relative h-64 md:h-80">
+                <img class="w-full h-full object-cover group-hover:scale-110 transition duration-500" src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7" alt="Living Room" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-4">
+                    <h3 class="text-white text-xl font-semibold">Living Room</h3>
+                </div>
+            </div>
+            <div class="group overflow-hidden rounded-lg shadow cursor-pointer relative h-64 md:h-80">
+                <img class="w-full h-full object-cover group-hover:scale-110 transition duration-500" src="https://images.unsplash.com/photo-1505693314120-0d443867891c" alt="Bedroom" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-4">
+                    <h3 class="text-white text-xl font-semibold">Bedroom</h3>
+                </div>
+            </div>
+            <div class="group overflow-hidden rounded-lg shadow cursor-pointer relative h-64 md:h-80">
+                <img class="w-full h-full object-cover group-hover:scale-110 transition duration-500" src="https://media.landmarkshops.in/cdn-cgi/image/h=750,w=750,q=85,fit=cover/homecentre/1000016194324-1000016194324-2710_01-2100.jpg" alt="Dining" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-4">
+                    <h3 class="text-white text-xl font-semibold">Dining</h3>
+                </div>
+            </div>
+            <div class="group overflow-hidden rounded-lg shadow cursor-pointer relative h-64 md:h-80">
+                <img class="w-full h-full object-cover group-hover:scale-110 transition duration-500" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36" alt="Workspace" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-4">
+                    <h3 class="text-white text-xl font-semibold">Workspace</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto p-8">
+        <h2 class="text-3xl font-bold mb-8 text-blue-950">Trending Furniture</h2>
+        <div id="productContainer" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8"></div>
+    </section>
+
+    <footer class="bg-blue-950 text-white p-12 mt-12">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="font-bold text-2xl mb-4 tracking-wider">CASALUXE</h3>
+                <p class="text-blue-200">Crafting luxury modern furniture designed to transform your house into a dream home.</p>
+            </div>
+            <div>
+                <h3 class="font-bold text-lg mb-4">Customer Support</h3>
+                <ul class="space-y-2 text-blue-200">
+                    <li><a href="info.html#about" class="hover:text-white">Our Story</a></li>
+                    <li><a href="info.html#contact" class="hover:text-white">Contact Us</a></li>
+                    <li><a href="info.html#terms" class="hover:text-white">Terms & Conditions</a></li>
+                    <li><a href="info.html#refund" class="hover:text-white">Return Policy</a></li>
+                    <li><a href="info.html#privacy" class="hover:text-white">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold text-lg mb-4">Newsletter</h3>
+                <p class="text-blue-200 mb-3">Subscribe for exclusive interior design tips and offers.</p>
+                <div class="flex">
+                    <input type="email" class="p-3 w-full rounded-l text-black focus:outline-none" placeholder="Email Address" />
+                    <button class="bg-white text-blue-950 font-bold px-4 py-3 rounded-r border-l border-gray-300 hover:bg-gray-100">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const furnitureProducts = [
+            { name: "Navy Velvet Sofa", price: 4599, img: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc" },
+            { name: "Marble Top Coffee Table", price: 1899, img: "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc" },
+            { name: "Modern Accent Chair", price: 1249, img: "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c" },
+            { name: "Solid Oak King Bed", price: 5499, img: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" },
+            { name: "Minimalist Dining Set", price: 3899, img: "https://images.unsplash.com/photo-1604578762246-41134e37f9cc" },
+            { name: "Luxury Bookshelf", price: 2199, img: "https://images.unsplash.com/photo-1594620302200-9a762244a156" }
+        ];
+
+        function renderProducts(id, data) {
+            const container = document.getElementById(id);
+            data.forEach(item => {
+                container.innerHTML += `
+                <div class='bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition duration-300'>
+                    <div class='overflow-hidden rounded-lg h-72 mb-4'>
+                        <img class='h-full w-full object-cover hover:scale-105 transition duration-500' src='${item.img}' alt='${item.name}'/>
+                    </div>
+                    <h3 class='text-lg font-semibold text-slate-800'>${item.name}</h3>
+                    <p class='text-blue-900 font-bold mt-1 text-xl'>$${item.price.toLocaleString('en-IN')}</p>
+                    <button class='bg-blue-900 hover:bg-blue-950 text-white font-medium w-full mt-4 py-3 rounded-lg transition'>
+                        Add to Cart
+                    </button>
+                </div>`;
+            });
+        }
+
+        renderProducts('productContainer', furnitureProducts);
+    </script>
+</body>
+</html>
